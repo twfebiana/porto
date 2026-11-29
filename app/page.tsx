@@ -80,20 +80,17 @@ const HeroSection = () => {
   return (
     <section id="home" className="pt-8 pb-12 md:pt-12 md:pb-16 px-6 max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
       <div className="flex-1 text-center md:text-left space-y-5">
-        <h2 className="text-blue-700 font-semibold tracking-wider text-sm uppercase">Halo, Selamat Datang!</h2>
+        <h2 className="text-blue-700 font-semibold tracking-wider text-sm uppercase">Informatics Engineering Fresh Graduate</h2>
         <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-blue-950 leading-tight">
-          Informatics Engineering <br className="hidden md:block" /> Fresh Graduate
+          Hi, I'm <br className="hidden md:block" /> Tri Wahyu Febiana.
         </h1>
         {/* <p className="text-lg text-slate-600 max-w-xl mx-auto md:mx-0 leading-relaxed">
           Saya adalah seorang lulusan Teknik Informatika yang bersemangat untuk memulai karir sebagai <strong>Data Analyst</strong>. Saya membantu mengubah data yang rumit menjadi wawasan yang dapat ditindaklanjuti untuk mendukung keputusan bisnis yang lebih baik.
         </p> */}
         <p className="text-lg text-slate-600 max-w-xl mx-auto md:mx-0 leading-relaxed">
-          Lulusan Teknik Informatika yang memiliki minat dan fokus pada
-          <strong> Data Analytics dan Business Intelligence</strong>.
-          Memiliki pengalaman dalam pengolahan, validasi, analisis data,
-          serta pembuatan dashboard menggunakan Microsoft Excel,
-          Power BI, dan Looker Studio untuk menghasilkan informasi yang
-          akurat dan mendukung pengambilan keputusan berbasis data.
+          Lulusan S1 Teknik Informatika yang memiliki minat dan fokus pada bidang
+          <strong> Data Management, Data Analytics, dan Digital Transformation</strong>.
+          Memiliki pengalaman dalam pengolahan dan analisis data, pengembangan sistem informasi, serta pembuatan dashboard interaktif menggunakan Microsoft Excel, SQL, Power BI, dan Looker Studio untuk mendukung pengelolaan informasi dan kebutuhan bisnis.
         </p>
         <div className="pt-2 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a href="#projects" className="bg-blue-900 text-white px-8 py-3 rounded-full font-medium hover:bg-blue-800 transition-all shadow-lg shadow-blue-900/20 flex items-center justify-center gap-2">
@@ -162,7 +159,7 @@ const AboutSection = () => {
       </div>
       
       <h2 className="font-serif text-3xl md:text-4xl font-bold text-blue-950 mb-12 text-center">Profil Singkat</h2>
-      
+      {/* 
       <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
         <div className="md:col-span-5 space-y-6">
           <h3 className="text-2xl md:text-3xl font-serif text-slate-800 leading-snug">
@@ -176,17 +173,7 @@ const AboutSection = () => {
         
         <div className="md:col-span-7 bg-white p-8 md:p-10 rounded-2xl shadow-sm border border-slate-100 relative">
           <div className="absolute top-0 left-0 w-1.5 h-full bg-blue-800 rounded-l-2xl"></div>
-          {/* <div className="space-y-5 text-slate-600 leading-relaxed text-left">
-            <p>
-              Saya adalah lulusan Teknik Informatika dari Universitas Trunojoyo Madura yang memiliki minat mendalam di bidang <strong>Analitik Data</strong> dan <strong>Machine Learning</strong>. Fokus utama saya mencakup pemrosesan bahasa alami (NLP), termasuk pengalaman dalam membangun <i>Aspect-Based Sentiment Analysis</i>.
-            </p>
-            <p>
-              Selain analisis data, saya memiliki pengalaman merancang arsitektur perangkat lunak berbasis MVC dan membangun aplikasi web interaktif. Saya memadukan kemampuan logika pemrograman dengan pendekatan analitis yang kuat untuk memecahkan masalah dunia nyata.
-            </p>
-            <p>
-              Melalui pengalaman memimpin kegiatan praktikum di laboratorium secara langsung, saya juga terbiasa mengajar dan membimbing mahasiswa, serta berkolaborasi dengan dosen untuk memastikan keselarasan tujuan pembelajaran.
-            </p>
-          </div> */}
+
           <div className="space-y-5 text-slate-600 leading-relaxed text-left">
             <p>
               Lulusan Teknik Informatika dari Universitas
@@ -222,6 +209,40 @@ const AboutSection = () => {
           </div>
         </div>
       </div>
+      */}
+
+      {/* <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-center"> */}
+        {/* <div className="md:col-span-5 space-y-6">
+          <h3 className="text-2xl md:text-3xl font-serif text-slate-800 leading-snug">
+            "Mengubah kompleksitas data menjadi wawasan yang bermakna."
+          </h3>
+          <div className="flex flex-wrap gap-2 pt-4">
+            <span className="px-4 py-1.5 bg-blue-50 text-blue-800 text-xs font-bold tracking-wider rounded-full border border-blue-200">SARJANA KOMPUTER</span>
+            <span className="px-4 py-1.5 bg-slate-50 text-slate-700 text-xs font-bold tracking-wider rounded-full border border-slate-200">TEKNIK INFORMATIKA</span>
+          </div>
+        </div> */}
+        
+        <div className="md:col-span-7 bg-white p-8 md:p-10 rounded-2xl shadow-sm border border-slate-100 relative">
+          <div className="absolute top-0 left-0 w-1.5 h-full bg-blue-800 rounded-l-2xl"></div>
+          <div className="space-y-5 text-slate-600 leading-relaxed text-left">
+            <p>
+              Saya merupakan lulusan S1 Teknik Informatika Universitas Trunojoyo Madura dengan IPK 3,77/4,00. Memiliki ketertarikan pada bidang
+              <strong> Data Management, Data Analytics, dan Digital Transformation</strong>. Saya memiliki pengalaman dalam mengumpulkan,
+              mengolah, membersihkan, memvalidasi, dan menganalisis data melalui
+              kegiatan penelitian maupun proyek analisis data.
+            </p>
+
+            <p>
+              Selain itu, saya memiliki pengalaman merancang dan mengembangkan sistem informasi berbasis web, termasuk membangun Content Management System (CMS), mengelola basis data, dan mengembangkan dashboard admin untuk mendukung pengelolaan informasi perusahaan. Saya juga memiliki pengalaman membuat dashboard interaktif menggunakan Microsoft Excel, SQL, Power BI, dan Looker Studio untuk menyajikan informasi, menganalisis tren, serta memantau indikator kinerja.
+            </p>
+
+            <p>
+              Pengalaman sebagai IT Support di Badan Pendapatan Daerah Kabupaten Mojokerto memberikan pemahaman mengenai dukungan operasional IT dan pemrosesan dokumen perpajakan dalam skala besar. Sementara itu, pengalaman sebagai Asisten Praktikum dan Asisten Peneliti membekali saya dengan kemampuan komunikasi, penyusunan materi, koordinasi, pemecahan masalah, serta kerja sama tim.
+            </p>
+          </div>
+        </div>
+      {/* </div> */}
+      
     </section>
   );
 };
@@ -236,10 +257,9 @@ const ExperienceSection = () => {
       period: 'Agu 2025 - Des 2025',
       description: [
         'Melaksanakan penelitian pada program MBKM Riset dengan topik "Multilabel Aspect Based Sentiment Analysis (M-ABSA) of Healthcare Service Based on Opinion Extraction and Powerset Labelling".',
-        'Mengelola proses pengumpulan data, pembersihan data, serta pelabelan ulasan pelayanan rumah sakit dan sentimen secara manual dan terstruktur untuk kebutuhan dataset.',
-        'Membangun dan melatih model menggunakan arsitektur IndoBERT untuk klasifikasi analisis sentimen.',
-        'Mengevaluasi metrik dan hasil pemodelan secara terstruktur guna meningkatkan akurasi dan performa model.',
-        'Menyusun dokumentasi teknis serta laporan penelitian.'
+        'Mengelola proses pengumpulan data, pembersihan data, dan melakukan pelabelan ulasan pelayanan rumah sakit secara terstruktur untuk membangun dataset penelitian.',
+        'Berhasil mengembangkan dan melatih model klasifikasi sentimen menggunakan arsitektur IndoBERT serta mengevaluasi performanya menggunakan metrik evaluasi model.',
+        'Menyusun dokumentasi teknis dan laporan penelitian berdasarkan tahapan serta hasil penelitian.'
       ],
       image: '/riset2.jpeg' 
     },
@@ -252,9 +272,8 @@ const ExperienceSection = () => {
       description: [
         'Memberikan bimbingan dalam kegiatan praktikum untuk mata kuliah Pengantar Teknologi Informasi, Dasar Pemrograman Web, dan Jaringan Komputer.',
         'Mengelola 2 kelas praktikum per semester dengan total 60+ mahasiswa.',
-        'Berkolaborasi dengan dosen mata kuliah untuk memastikan keselarasan kurikulum antara mata kuliah dan praktikum.',
-        'Menyusun materi praktikum dan modul ajar, serta melakukan evaluasi dan penilaian tugas praktikum.',
-        'Memberikan pendampingan proaktif dan troubleshooting live-code secara langsung kepada mahasiswa yang mengalami kendala teknis selama sesi kelas berlangsung.',
+        'Menyusun materi dan modul praktikum, serta melakukan evaluasi dan penilaian tugas praktikum.',
+        'Memberikan pendampingan proaktif dan troubleshooting live-code kepada mahasiswa yang mengalami kendala teknis selama sesi kelas berlangsung.',
         'Menjadi mentor untuk penugasan dan proyek bagi lebih dari 20 mahasiswa per semester serta memastikan target pembelajaran praktikum tercapai secara tepat waktu.'
       ],
       image: '/Asprak1.jpeg' 
@@ -266,9 +285,9 @@ const ExperienceSection = () => {
       company: 'PT Media Nusa Mandiri',
       period: 'Feb 2025 - Jun 2025',
       description: [
-        'Merancang dan mengembangkan website profil perusahaan secara full-stack, mulai dari desain UI/UX di Figma hingga implementasi menggunakan pola arsitektur MVC dengan menerapkan framework Tailwind CSS, dan jQuery.',
-        'Membangun sistem Content Management System (CMS) yang memungkinkan admin mengelola harga produk, diskon, event, informasi perusahaan, artikel blog, dan layanan jasa secara dinamis.',
-        'Melakukan pendataan keluhan serta masukan klien secara terstruktur terkait produk sistem informasi akuntansi yang dikembangkan oleh perusahaan.',
+        'Berhasil merancang dan mengembangkan website profil perusahaan secara full-stack, mulai dari desain UI/UX di Figma hingga implementasi menggunakan pola arsitektur MVC dengan menerapkan framework Tailwind CSS, dan jQuery.',
+        'Berhasil membangun sistem Content Management System (CMS) untuk mengelola harga produk, diskon, event, informasi perusahaan, artikel blog, dan layanan jasa secara dinamis.',
+        'Melakukan pendataan keluhan serta masukan klien terkait produk sistem informasi akuntansi yang dikembangkan oleh perusahaan.',
         'Berkoordinasi secara lintas fungsi dengan tim IT, Quality Control, dan manajemen untuk mengintegrasikan perbaikan dan memastikan pengembangan web selaras dengan tujuan bisnis perusahaan.'
       ],
       image: '/medusa1.jpeg'
@@ -281,9 +300,8 @@ const ExperienceSection = () => {
       period: 'Jan 2025 - Feb 2025',
       description: [
         'Menangani instalasi, perakitan, dan pemeliharaan perangkat keras IT (komputer, monitor, printer, dan infrastruktur kabel) untuk menjamin kelancaran operasional kerja.',
-        'Ikut serta dalam pencetakan massal 600.000+ Surat Pemberitahuan Pajak Terutang (SPPT) PBB P-2 dalam kurun waktu kurang dari 1 bulan dengan tingkat akurasi tinggi.',
-        'Melakukan verifikasi data, penataan, dan pengepakan dokumen SPPT berdasarkan wilayah guna mencegah kesalahan distribusi oleh petugas pajak.',
-        'Ikut serta dalam memberikan pelayanan administrasi perpajakan di Mall Pelayanan Publik.'
+        'Berkontribusi dalam pemrosesan 600.000+ Surat Pemberitahuan Pajak Terutang (SPPT) PBB P-2 dalam kurun waktu kurang dari 1 bulan dengan tingkat akurasi tinggi.',
+        'Membantu pelayanan administrasi perpajakan di Mall Pelayanan Publik untuk mendukung kelancaran pelayanan pajak kepada masyarakat.'
       ],
       image: '/Bapenda1.jpeg'
     },
@@ -294,7 +312,7 @@ const ExperienceSection = () => {
       company: 'Wargalab Universitas Trunodjoyo Madura',
       period: 'Jun 2024 - Jun 2025',
       description: [
-        'Mengelola administrasi dan alokasi anggaran keuangan untuk pengadaan inventaris barang laboratorium pada 5 ruangan Laboratorium Program Studi Teknik Informatika guna mendukung operasional kegiatan praktikum dan event mahasiswa.',
+        'Mengelola administrasi dan alokasi anggaran keuangan untuk pengadaan inventaris barang laboratorium pada 5 ruangan Laboratorium Program Studi Teknik Informatika guna mendukung kegiatan praktikum dan operasional laboratorium.',
         'Mengatur dan memproses pencairan honorarium untuk 36 Asisten Praktikum serta 15 Admin Mahasiswa di seluruh ruangan laboratorium.'
       ],
       image: '/wargalab1.jpeg' 
@@ -853,7 +871,7 @@ const Footer = () => {
       <div className="max-w-4xl mx-auto px-6 text-center">
         <h2 className="font-serif text-3xl md:text-4xl font-bold text-white mb-6">Mari Berdiskusi</h2>
         <p className="text-slate-400 mb-10 max-w-lg mx-auto">
-          Saya selalu terbuka untuk mendiskusikan peluang baru sebagai Data Analyst atau proyek yang menarik.
+          Saya selalu terbuka untuk mendiskusikan peluang baru di bidang pengelolaan data, analisis data, pengembangan sistem informasi, dan transformasi digital. 
         </p>
         
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8 mb-12">
@@ -871,7 +889,7 @@ const Footer = () => {
             <span>WhatsApp</span>
           </a>
           <a 
-            href="www.linkedin.com/in/tri-wahyu-febiana" 
+            href="https://www.linkedin.com/in/in/tri-wahyu-febiana" 
             target="_blank" 
             rel="noreferrer" 
             className="flex items-center gap-3 hover:text-white transition-colors bg-slate-800 px-6 py-3 rounded-full w-full sm:w-auto justify-center"
